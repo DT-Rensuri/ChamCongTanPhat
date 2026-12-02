@@ -1,0 +1,11 @@
+{
+  "version": "v0.1.5",
+  "notes": "Cập nhật tính năng mới và sửa lỗi chấm công.",
+  "pub_date": "2026-12-01T16:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSm5uMFdJc3M1czNVaVEwTUgwNEQ1ZEp0d282amZlNFBGdGtLaERwSzBKQnFkMW9Gck5vK0t6ekVaanFPWk5lZkVHMGlsYUtCclVFRlY0UWFMdzNFaG9ZdDF0L3EvMkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk5MTQyCWZpbGU6UE0gY2hhbSBjb25nIFRhbiBQaGF0XzAuMS41X3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjEuNQpPYU5PaVp5UFducXJRODV2QWRjbzd5MFFvYnA4YkNITFR6NzlMUUMycjJQSDU0a2ZaSzRFckZhUE5Nb0ZYcExvSk94U1UzVDViVTNqWFU4R0RlVGREUT09Cg==",
+      "url": "https://github.com/DT-Rensuri/ChamCongTanPhat/releases/download/v0.1.5/PM.cham.cong.Tan.Phat_0.1.5_x64-setup.exe"
+    }
+  }
+}
