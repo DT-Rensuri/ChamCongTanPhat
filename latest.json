@@ -4,8 +4,8 @@
   "pub_date": "2026-12-01T16:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSm5uMFdJc3M1czRyT1BwNmlNMWpFSytibEpEeGhPcVNQY2FzT0pPZzl0WGx0ODllS3JqQU4vWU0zVzdRSEo4dkxNMlR6Y2FnTlR5am9CWGhpS0ZTeHNCbTlNTlVvQ2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1NDU3CWZpbGU6UE0gY2hhbSBjb25nIFRhbiBQaGF0XzAuMS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNgpBR1RaQ2FPMVJtcS9CNGJqRk9mbHBHWjJMeGIvZ3I0bDJmYVZGODZIN0dQRHFNSWVUZXFjeEdUZUQzQTZtYkFqb3h2M0NtLzhCcE9SWkE2cmFNWGZCQT09Cg==",
-      "url": "https://github.com/DT-Rensuri/ChamCongTanPhat/releases/download/v0.1.7/PM.cham.cong.Tan.Phat_0.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSm5uMFdJc3M1cytSR3NiLzRGOFZmUVowM0dCNTlYZk5HV3pvNUtoeWRLcDRZSVpWcGJVanB4UE9KV2hhVnZtOSsrS2kwZFpBQjh1V2hsakdBOVhVSE9RWkNmK1lITUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM5OTU5CWZpbGU6UE0gQ2hhbSBjb25nIFRhbiBQaGF0XzAuMS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOAp4VVJ5MEhDdlkzZEF0VkR0amZSbHR5RVFtTk9rZ3N6QlpVN0YwUlVDYVRYUTRBTkVpY21GdnpLSWVhS3dWeW0vZFB1V2R4WUNTZEo3UUxjTjc4Q1NEQT09Cg==",
+      "url": "https://github.com/DT-Rensuri/ChamCongTanPhat/releases/download/v0.1.8/PM.cham.cong.Tan.Phat_0.1.8_x64-setup.exe"
     }
   }
 }
