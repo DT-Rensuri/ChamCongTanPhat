@@ -1,11 +1,11 @@
 {
-  "version": "v0.1.9",
+  "version": "v1.0.0",
   "notes": "Cập nhật tính năng mới và sửa lỗi chấm công.",
   "pub_date": "2026-12-05T16:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSm5uMFdJc3M1czdMNC8rTzFhRVZPc29xZjZUa3paVHBsaGdacnVOOERBNnZDRzZVcWpNV04vaEVLeXNETkFjK01kWEpiK0w5Qjc3a0RzeHdoV3BjZ09ZeVB5cTFFb2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyOTM1CWZpbGU6UE0gQ2hhbSBjb25nIFRhbiBQaGF0XzAuMS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOQo1eDM4WFNobHRwNTFocno5aHpKUzJ4ak9pTG5OZWh3MUh5TXpuYlJoV25RNXVJODhiQ1FzcDF6VkQySHpIQy85VzBudU4rWW9FdldYOFBVYzR0bGRBdz09Cg==",
-      "url": "https://github.com/DT-Rensuri/ChamCongTanPhat/releases/download/v0.1.9/PM.cham.cong.Tan.Phat_0.1.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSm5uMFdJc3M1c3c0b0VWUWRHUHZrb2YxeC9CaERyUWFObVFtS1krNjdra09uUWczTHhmN2E2by95UnhLZ1VWZ1JJOGpZZ2NwckR6RXViUWFRcXN5aVNMK0ltcWtCSHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ2MTE5CWZpbGU6UE0gQ2hhbSBjb25nIFRhbiBQaGF0XzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMApsUzZaUzNnc0dGMktXeHdFclVjVTBuQWVXcXdxWHA4bkpwV1hHaHFZVTZQYUFnM0R2RlFRaGVnMENjMjBVKytyN0hyMmJKRDF4SG9WTWs4a0lXNTRDZz09Cg==",
+      "url": "https://github.com/DT-Rensuri/ChamCongTanPhat/releases/download/v1.0.0/PM.cham.cong.Tan.Phat_1.0.0_x64-setup.exe"
     }
   }
 }
